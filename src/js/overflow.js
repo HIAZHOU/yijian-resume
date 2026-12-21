@@ -100,7 +100,7 @@ function updateA4Status() {
 
   if (result.overflow) {
     const msg = `⚠️ 超出 A4 约 ${result.mmBeyond.toFixed(1)} mm`;
-    if (statusEl)  { statusEl.textContent = msg; statusEl.style.color = "#dc2626"; }
+    if (statusEl)  { statusEl.textContent = msg; statusEl.dataset.state = "over"; }
     if (btnLabel)  btnLabel.textContent = `修复溢出 ${result.mmBeyond.toFixed(1)}mm`;
     if (fixBtn) {
       fixBtn.hidden = false;
@@ -108,7 +108,7 @@ function updateA4Status() {
       fixBtn.classList.add("toolbar-btn-warn");
     }
   } else {
-    if (statusEl)  { statusEl.textContent = "✓ A4 排版正常"; statusEl.style.color = "#16a34a"; }
+    if (statusEl)  { statusEl.textContent = "✓ A4 排版正常"; statusEl.dataset.state = "ok"; }
     if (btnLabel)  btnLabel.textContent = "修复溢出";
     if (fixBtn) {
       fixBtn.hidden = true;
