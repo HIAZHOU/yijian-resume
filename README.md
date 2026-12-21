@@ -2,7 +2,7 @@
 
 > **让 AI 只改内容，不碰版式。** 把简历写成 Markdown，剩下的一页 A4 排版、PDF 输出交给一简。
 
-在线使用：<https://hiahzou.github.io/yijian-resume/> · 也可以把 `index.html` 下载下来双击打开，全程离线。
+在线使用：<https://hiazhou.github.io/yijian-resume/> · 也可以把 `index.html` 下载下来双击打开，全程离线。
 
 ![一简界面预览：左侧工具栏 + A4 简历（虚构示例「王小策」）](docs/demo.png)
 
