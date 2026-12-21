@@ -1,0 +1,15 @@
+# 依赖与系统文件
+node_modules/
+.DS_Store
+Thumbs.db
+
+# 本地临时与工具输出
+.worktrees/
+coverage/
+test-results/
+playwright-report/
+
+# 个人输入与导出物（请勿提交自己的简历、照片、PDF）
+*.pdf
+*.docx
+*.doc
